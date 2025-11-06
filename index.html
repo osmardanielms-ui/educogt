@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Desafío de la Educación: ¿Por Qué la Niñez no Estudia?</title>
+    <style>
+        /* Estilos generales de marca */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        
+        /* --- ESTILOS DEL ENCABEZADO (HEADER) --- */
+        .header {
+            background-color: #ffffff; /* ¡Blanco! */
+            color: #2968a5; /* Color del texto sobre el fondo blanco */
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra más sutil para fondo blanco */
+        }
+
+        /* Estilos del Logo */
+        .header .logo img {
+            height: 40px; /* Tamaño del logo */
+            width: auto;
+        }
+        
+        /* Estilos del Botón de Donación en el Header */
+        .header .donate-button {
+            /* CAMBIO: Fondo verde (#2fb283) y texto blanco */
+            background-color: #2fb283; 
+            color: white; 
+            padding: 8px 15px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+        .header .donate-button:hover {
+            /* CAMBIO: Hover verde oscuro para consistencia */
+            background-color: #248b62;
+        }
+
+        /* Estilo para el Icono dentro del botón */
+        .header .donate-button img {
+            height: 24px; /* CAMBIO: Aumentado el tamaño del icono a 24px */
+            margin-right: 8px;
+        }
+        /* --- FIN DE ESTILOS DEL ENCABEZADO --- */
+
+        /* Estilos del Contenido del Artículo */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #2968a5; 
+        }
+        h1 {
+            border-bottom: 3px solid #e8d528; 
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        blockquote {
+            background-color: #f0f8ff;
+            border-left: 5px solid #2fb283; 
+            padding: 15px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        .cta-button {
+            display: block;
+            width: 80%;
+            margin: 40px auto;
+            padding: 15px;
+            text-align: center;
+            background-color: #2fb283; /* ¡Color Verde! */
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #248b62; /* Verde un poco más oscuro al pasar el ratón */
+        }
+
+        /* Estilos de la Gráfica */
+        .grafica-container {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+        .grafica-barra {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .barra-etiqueta {
+            width: 170px; 
+            font-size: 0.9em;
+            font-weight: bold;
+            color: #2968a5;
+        }
+        .barra-relleno {
+            height: 25px;
+            background-color: #e8d528;
+            border-radius: 3px;
+            position: relative;
+            flex-grow: 1;
+            margin-right: 10px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .barra-porcentaje {
+            position: absolute;
+            right: 5px;
+            color: #333;
+            font-weight: bold;
+            font-size: 0.8em;
+            line-height: 25px;
+        }
+        .riesgos {
+            border: 2px solid #2fb283;
+            padding: 15px;
+            margin: 25px 0;
+            background-color: #f0fff0;
+        }
+        /* ESTILOS DE LA CONCLUSIÓN (CAJA CIAN) - MODIFICADOS PARA SER MÁS LLAMATIVOS */
+        .conclusion {
+            background-color: #ccf5ff; /* Cian más claro y vibrante */
+            padding: 30px; /* Más padding para que respire */
+            border-radius: 10px; /* Bordes más redondeados */
+            text-align: center;
+            font-size: 1.3em; /* Más grande */
+            font-weight: 900; /* Extra-bold */
+            color: #1a4d7d; /* Color azul oscuro para alto contraste */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Sombra de caja para resaltar */
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5); /* Sombra de texto sutil */
+        }
+        /* FIN ESTILOS DE LA CONCLUSIÓN */
+
+        /* --- ESTILOS DEL PIE DE PÁGINA (FOOTER) --- */
+        .footer {
+            background-color: #2fb283; /* ¡Color Verde de la marca! */
+            color: white;
+            padding: 30px 40px;
+            margin-top: 50px; /* Separación del contenido principal */
+            text-align: center;
+            font-size: 0.9em;
+        }
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .footer a {
+            color: #e8d528; /* Amarillo para enlaces (contraste con el verde) */
+            text-decoration: none;
+            margin: 0 5px;
+            transition: color 0.3s;
+        }
+        .footer a:hover {
+            color: #fff;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <!-- ************************************ -->
+    <!-- ENCABEZADO (HEADER) -->
+    <!-- ************************************ -->
+    <header class="header">
+        <div class="logo">
+            <!-- 
+                AQUÍ DEBES CAMBIAR LA RUTA 'ruta/a/tu/logo.png' por la URL o ruta de tu logotipo de EDUCO. 
+                Si el logo es oscuro, se verá bien sobre el fondo blanco. Si es blanco, tendrás que usar una versión oscura del logo.
+            -->
+            <a href="/"><img src="Educo.png" alt="Logo EDUCO"></a>
+        </div>
+        <a href="[URL_A_PAGINA_DE_DONACIONES]" class="donate-button">
+            <!-- 
+                AQUÍ DEBES CAMBIAR LA RUTA 'ruta/a/tu/icono_donacion.png' por la URL o ruta de tu icono de donación. 
+            -->
+            <img src="Donar.png" alt="Icono Donación">
+            DONAR
+        </a>
+    </header>
+    <!-- ************************************ -->
+    
+    <div class="container">
+        
+        <!-- Título principal anclado al concepto -->
+        <h1>🛑 El Desafío de la Educación: ¿Por Qué la Niñez no Estudia?</h1>
+        
+        <!-- 1. CAUSA: Por qué no tienen educación (Se eliminó el numeral romano "I.") -->
+        <h2>La Semilla Q'anil Asfixiada: ¿Por Qué No Van a la Escuela?</h2>
+        <p>La deserción escolar no es una elección, es una consecuencia de la <strong><em>pobreza estructural</em></strong> que asfixia el potencial de la <strong><em>Semilla Q'anil</em></strong>. Los obstáculos para cultivar la sabiduría (Q'anil) en Guatemala son sistémicos:</p>
+        
+        <ul>
+            <li><strong><em>Costo de Oportunidad</em></strong>: La necesidad inmediata de subsistencia obliga a los niños a trabajar. Un día en el aula es un día sin ingreso para la familia.</li>
+            <li><strong><em>Distancia y Peligro</em></strong>: Largos caminos, a menudo inseguros o intransitables (ríos, montañas), desmotivan la asistencia constante, especialmente a niñas.</li>
+            <li><strong><em>Falta de Infraestructura</em></strong>: Escuelas con aulas en mal estado, carencia de materiales básicos y falta de maestros bilingües que refuercen la identidad cultural.</li>
+            <li><strong><em>Discriminación y Barreras Culturales</em></strong>: La educación no siempre está adaptada a las cosmovisiones indígenas, creando una desconexión y una falta de pertenencia.</li>
+        </ul>
+
+        <!-- 2. EFECTO: Qué les sucede a los niños sin educación (Se eliminó el numeral romano "II.") -->
+        <h2>El Q'anil que se Vende: El Destino sin Sabiduría</h2>
+        <!-- CORRECCIÓN SOLICITADA: Se restauró el énfasis (cursiva) a Q'anil -->
+        <p>Cuando la educación se interrumpe, el <strong><em>Q'anil</em></strong> no se cultiva, y el niño pierde las herramientas para un futuro digno. El destino es la mano de obra no calificada, donde el cuerpo reemplaza a la inteligencia.</p>
+
+        <!-- 3. GRÁFICA: Distribución de trabajos desfavorables -->
+        <div class="grafica-container">
+            <h3 style="color: #2fb283; text-align: center;">Proyección Laboral: Trabajos sin Educación Primaria Completa</h3>
+            
+            <div class="grafica-barra">
+                <div class="barra-etiqueta">Trabajo Agrícola Manual (Cosechas)</div>
+                <div class="barra-relleno" style="width: 90%;">
+                    <span class="barra-porcentaje">90%</span>
+                </div>
+            </div>
+
+            <div class="grafica-barra">
+                <div class="barra-etiqueta">Ventas Ambulantes y Calles</div>
+                <div class="barra-relleno" style="width: 75%;">
+                    <span class="barra-porcentaje">75%</span>
+                </div>
+            </div>
+
+            <div class="grafica-barra">
+                <div class="barra-etiqueta">Construcción No Cualificada</div>
+                <div class="barra-relleno" style="width: 55%; background-color: #2fb283;">
+                    <span class="barra-porcentaje" style="color: white;">55%</span>
+                </div>
+            </div>
+
+            <div class="grafica-barra">
+                <div class="barra-etiqueta">Servicios Domésticos no Regulados</div>
+                <div class="barra-relleno" style="width: 40%; background-color: #2fb283;">
+                    <span class="barra-porcentaje" style="color: white;">40%</span>
+                </div>
+            </div>
+            
+            <p style="font-size: 0.8em; text-align: right; margin-top: 10px;">*Las cifras representan la alta probabilidad de ingresar a estos sectores sin el grado educativo adecuado.</p>
+        </div>
+
+        <!-- 4. RIESGOS: Trabajos más peligrosos (Se eliminó el numeral romano "III.") -->
+        <h2>Los Caminos Más Peligrosos: La Pérdida de la Dignidad</h2>
+        <div class="riesgos">
+            <p>Más allá de la baja remuneración, los trabajos desfavorables exponen a los niños a riesgos que comprometen su salud y seguridad. Los más peligrosos son aquellos que combinan <strong><em>esfuerzo físico extremo, exposición química y falta de derechos</em></strong>:</p>
+            <ul>
+                <li><strong><em>Exposición a Pesticidas</em></strong>: Niños en cosechas de café o caña, sin protección, sufren daños respiratorios permanentes.</li>
+                <li><strong><em>Transporte de Cargas Pesadas</em></strong>: El acarreo de leña o materiales de construcción causa deformaciones esqueléticas irreversibles.</li>
+                <li><strong><em>Explotación</em></strong>: El trabajo en servicios domésticos a temprana edad expone a las niñas al aislamiento y a un alto riesgo de abuso.</li>
+            </ul>
+        </div>
+
+        <!-- 5. CONCLUSIÓN: Diferencia de ingresos (Se eliminó el numeral romano "IV.") -->
+        <h2>La Cosecha de la Sabiduría: El Valor de la Inversión</h2>
+        <p>La educación no es un gasto, es la única inversión que transforma el destino financiero de una persona y de toda una comunidad. La diferencia de ingresos es la prueba más clara de que el <strong><em>Q'anil es rentable:</em></strong></p>
+        
+        <div class="conclusion">
+            <p><strong><em>Un adulto con educación primaria incompleta</em></strong> gana, en promedio, solo el <strong><em>45% del salario mínimo</em></strong> vital por hora.</p>
+            <p><strong><em>Un adulto que completa la educación básica</em></strong> (secundaria) duplica ese ingreso y tiene una probabilidad <strong><em>9 veces mayor</em></strong> de escapar de la pobreza extrema.</p>
+        </div>
+
+        <p style="text-align: center; margin-top: 30px;"><strong>Tu donación no solo da un libro; garantiza una vida de dignidad y potencial. Ayúdanos a sembrar esta diferencia.</strong></p>
+
+        <!-- CTA Final -->
+        <a href="[URL_A_PAGINA_DE_DONACIONES]" class="cta-button">
+            ¡SIEMBRA EL Q'anil! DONA AHORA Y CULTIVA EL FUTURO
+        </a>
+
+    </div>
+
+    <!-- ************************************ -->
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <!-- ************************************ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Título del footer actualizado (sin "Guatemala") -->
+            <h3>EDUCO</h3>
+            <!-- Dirección eliminada -->
+            <p><strong>Teléfono:</strong> <a href="tel:+50223030000">(+502) 2303 0000</a></p>
+            <!-- Emails sin el .gt -->
+            <p><strong>Email:</strong> <a href="mailto:contacto@educo.org">contacto@educo.org</a> | <a href="mailto:donaciones@educo.org">donaciones@educo.org</a></p>
+        </div>
+    </footer>
+</body>
+</html>
